@@ -20,7 +20,7 @@ GROUPS_EXTRA="wheel,video,input,render,docker"
 HERE="$(cd "$(dirname "$0")" && pwd)"
 PROGS="$HERE/progs.tsv"
 
-STEPS="pacman sudo user paru progs services dotfiles nvim fonts gsettings eww_state hyprbars firefox shell nobeep"
+STEPS="pacman sudo user paru progs hardware services dotfiles nvim fonts gsettings eww_state hyprbars firefox shell nobeep"
 
 log() { printf '\033[1;34m==>\033[0m %s\n' "$*"; }
 warn() { printf '\033[1;33m==> warning:\033[0m %s\n' "$*" >&2; }
@@ -104,6 +104,19 @@ step_progs() {
     log "Installing programs from progs.tsv"
     # shellcheck disable=SC2046
     as_user paru -S --needed --noconfirm --skipreview $(awk -F'\t' 'NR > 1 { print $1 }' "$PROGS")
+}
+
+# Setup that depends on the machine rather than the desktop. Driver packages
+# are not chosen here: which NVIDIA branch fits depends on the card's
+# generation, so install that by hand before running this step.
+step_hardware() {
+    if modinfo -F version nvidia >/dev/null 2>&1; then
+        log "NVIDIA driver found: enabling DRM modesetting for Hyprland"
+        printf 'options nvidia_drm modeset=1 fbdev=1\n' >/etc/modprobe.d/nvidia.conf
+        # The option is read when the module loads, which may be in the initramfs.
+        mkinitcpio -P >/dev/null
+        warn "reboot for nvidia_drm modesetting to take effect"
+    fi
 }
 
 step_services() {

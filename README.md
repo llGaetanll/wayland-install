@@ -19,6 +19,7 @@ Steps can be run on their own, e.g. `sudo ./install.sh dotfiles fonts`:
 | `user`      | creates the user if missing                                   |
 | `paru`      | installs paru                                                 |
 | `progs`     | installs everything in `progs.tsv`                            |
+| `hardware`  | NVIDIA: enables `nvidia_drm` modesetting (driver installed by hand) |
 | `services`  | adds the user to its groups, enables the runit services       |
 | `dotfiles`  | clones `wayland` to `~/files/github/wayland`, symlinks it in  |
 | `nvim`      | clones `nvim-lite` and links it to `~/.config/nvim`           |
