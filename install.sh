@@ -223,15 +223,26 @@ step_hyprbars() {
 # Firefox only creates its profile on first launch, so this step is a no-op
 # until then; rerun it as ./install.sh firefox.
 step_firefox() {
-    local profile
-    # Only one of the two places exists, and find exits 1 for the other; under
-    # pipefail that status would end the whole script here, silently.
-    profile="$({ find "$home/.config/mozilla/firefox" "$home/.mozilla/firefox" \
-        -maxdepth 1 -name '*.default-release' 2>/dev/null || true; } | head -1)"
-    if [ -z "$profile" ]; then
+    # A profile is a folder with a prefs.js, which Firefox writes on exit. A new
+    # machine has exactly one. More means a profile reset or a change of Firefox
+    # package left others behind, and nothing on disk says plainly which one is
+    # in use (Firefox keys that on a hash of its install path), so the choice is
+    # left to the person rather than guessed. Only one of the two places exists;
+    # `|| true` keeps pipefail from ending the script on the other.
+    local profiles n
+    profiles="$(ls -d "$home"/.config/mozilla/firefox/*/prefs.js \
+        "$home"/.mozilla/firefox/*/prefs.js 2>/dev/null || true)"
+    n="$(printf '%s' "$profiles" | grep -c . || true)"
+    if [ "$n" -eq 0 ]; then
         warn "no Firefox profile yet: launch Firefox once, then run ./install.sh firefox"
         return
     fi
+    if [ "$n" -gt 1 ]; then
+        warn "several Firefox profiles; link user.js and chrome/ into the one you use:"
+        printf '%s\n' "$profiles" | sed 's|/prefs.js$||; s|^|    |' >&2
+        return
+    fi
+    local profile="${profiles%/prefs.js}"
     log "Linking Firefox user.js and chrome/ into $profile"
     link "$home/.config/firefox/user.js" "$profile/user.js"
     link "$home/.config/firefox/chrome" "$profile/chrome"
