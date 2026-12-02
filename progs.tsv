@@ -45,7 +45,7 @@ libreoffice-still	LibreOffice maintenance branch
 linux	The Linux kernel and modules
 linux-firmware	Firmware files for Linux - Default set
 linux-headers	Headers and scripts for building modules for the Linux kernel
-localsend	An open source cross-platform alternative to AirDrop
+localsend-bin	An open source cross-platform alternative to AirDrop (prebuilt)
 mako	Lightweight notification daemon for Wayland
 minecraft-launcher	Official Minecraft Launcher
 mpv	a free, open source, and cross-platform media player
@@ -70,6 +70,7 @@ rawtherapee	A powerful cross-platform raw image processing program
 ripgrep	A search tool that combines the usability of ag with the raw speed of grep
 rofi	A window switcher, application launcher and dmenu replacement
 rsync	A fast and versatile file copying tool for remote and local files
+rtkit	Realtime Policy and Watchdog Daemon
 runit	a cross-platform Unix init scheme with service supervision
 rustup	The Rust toolchain installer
 signal-desktop	Signal Private Messenger for Linux
