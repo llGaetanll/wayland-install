@@ -15,7 +15,7 @@ HYPRBARS_REPO="https://github.com/hyprwm/hyprland-plugins.git"
 PARU_REPO="https://aur.archlinux.org/paru-bin.git"
 
 PARALLEL_DOWNLOADS=20
-SERVICES="dbus NetworkManager bluetoothd chrony docker sshd"
+SERVICES="dbus NetworkManager bluetoothd chrony docker sshd tailscale"
 GROUPS_EXTRA="wheel,video,input,render,docker"
 
 HERE="$(cd "$(dirname "$0")" && pwd)"

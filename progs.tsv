@@ -76,6 +76,8 @@ rustup	The Rust toolchain installer
 signal-desktop	Signal Private Messenger for Linux
 slurp	Select a region in a Wayland compositor
 sof-firmware	Sound Open Firmware
+tailscale	A mesh VPN that makes it easy to connect your devices
+tailscale-runit	Runit service script for tailscale
 tcpdump	Powerful command-line packet analyzer
 tmux	Terminal multiplexer
 transmission-gtk	Fast, easy, and free BitTorrent client (GTK+ GUI)
