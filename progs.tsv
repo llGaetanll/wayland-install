@@ -17,10 +17,13 @@ docker-buildx	Docker CLI plugin for extended build capabilities with BuildKit
 docker-compose	Fast, isolated development environments using Docker
 docker-runit	Runit service script for docker
 doctl	The official command line interface for the DigitalOcean API
+dosfstools	DOS filesystem utilities
 efibootmgr	Linux user-space application to modify the EFI Boot Manager
 elogind-runit	runit service scripts for elogind
 eww	Standalone widget system made in Rust
 ex-vi-compat	The ex and vi commands based on vim's compatibility modes
+exfatprogs	exFAT filesystem userspace utilities for the Linux Kernel exfat driver
+ffmpeg	Complete solution to record, convert and stream audio and video
 firefox-bin	Standalone web browser from mozilla.org - Static binaries from upstream
 fwupd	Simple daemon to allow session software to update firmware
 git	the fast distributed version control system
@@ -50,6 +53,7 @@ nemo	File manager for Cinnamon (Nautilus fork)
 neovim	Fork of Vim aiming to improve user experience, plugins, and GUIs
 networkmanager	Network connection manager and user applications
 networkmanager-runit	runit service scripts for networkmanager
+nftables	Netfilter tables userspace tools
 oculante	A minimalistic image viewer with analysis and editing tools
 okular	Document Viewer
 openresolv	resolv.conf management framework (resolvconf)
@@ -71,6 +75,7 @@ rustup	The Rust toolchain installer
 signal-desktop	Signal Private Messenger for Linux
 slurp	Select a region in a Wayland compositor
 sof-firmware	Sound Open Firmware
+tcpdump	Powerful command-line packet analyzer
 tmux	Terminal multiplexer
 transmission-gtk	Fast, easy, and free BitTorrent client (GTK+ GUI)
 ttf-apple-emoji	Apple Color Emoji is a color typeface used by iOS and macOS to display emoji
