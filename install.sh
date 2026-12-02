@@ -10,6 +10,7 @@ set -euo pipefail
 
 WAYLAND_REPO="https://github.com/llGaetanll/wayland.git"
 NVIM_REPO="https://github.com/llGaetanll/nvim-lite.git"
+EVAL_REPO="https://github.com/llGaetanll/eval.git"
 HYPRBARS_REPO="https://github.com/hyprwm/hyprland-plugins.git"
 PARU_REPO="https://aur.archlinux.org/paru-bin.git"
 
@@ -205,6 +206,9 @@ step_gsettings() {
 
 step_eww_state() {
     log "Building eww-state"
+    # A dev-dependency of its tests, but cargo resolves the whole workspace
+    # before it builds anything, so a release build needs it beside wayland too.
+    clone "$EVAL_REPO" "$gh/eval"
     as_user cargo build -q --release --manifest-path "$wayland/eww-state/Cargo.toml"
     as_user install -m755 "$wayland/eww-state/target/release/eww-state" "$home/.local/bin/eww-state"
 }
