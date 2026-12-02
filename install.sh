@@ -170,6 +170,14 @@ step_dotfiles() {
     done
     link .config/zsh/.zshrc "$home/.zshrc"
 
+    # Copied, not linked: eww-state rewrites it by renaming a new file over it
+    # whenever an app is dragged, which would replace a symlink with a file.
+    # The repo's copy is only the starting order.
+    if [ ! -e "$home/.config/eww-state/dock.conf" ]; then
+        as_user mkdir -p "$home/.config/eww-state"
+        as_user cp "$wayland/eww-state/dock.conf" "$home/.config/eww-state/dock.conf"
+    fi
+
     [ -d "$wayland/.config/hypr/wallpapers" ] ||
         warn "wallpapers are not in git: copy them into ~/.config/hypr/wallpapers/"
 }
