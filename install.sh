@@ -224,8 +224,10 @@ step_hyprbars() {
 # until then; rerun it as ./install.sh firefox.
 step_firefox() {
     local profile
-    profile="$(find "$home/.config/mozilla/firefox" "$home/.mozilla/firefox" \
-        -maxdepth 1 -name '*.default-release' 2>/dev/null | head -1)"
+    # Only one of the two places exists, and find exits 1 for the other; under
+    # pipefail that status would end the whole script here, silently.
+    profile="$({ find "$home/.config/mozilla/firefox" "$home/.mozilla/firefox" \
+        -maxdepth 1 -name '*.default-release' 2>/dev/null || true; } | head -1)"
     if [ -z "$profile" ]; then
         warn "no Firefox profile yet: launch Firefox once, then run ./install.sh firefox"
         return
