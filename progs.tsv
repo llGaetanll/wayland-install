@@ -1,0 +1,97 @@
+package	description
+alacritty	A cross-platform, GPU-accelerated terminal emulator
+alsa-firmware	Firmware binaries for loader programs in alsa-tools and hotplug firmware loader
+alsa-utils	Advanced Linux Sound Architecture - Utilities
+base	Minimal package set to define a basic Artix Linux installation
+base-devel	Basic tools to build Artix Linux packages
+bluez-runit	runit service scripts for bluez
+bluez-utils	Development and debugging utilities for the bluetooth protocol stack
+brightnessctl	Lightweight brightness control tool
+chrony	Lightweight NTP client and server
+chrony-runit	Runit service script for chrony
+clang	C language family frontend for LLVM
+cmake	A cross-platform open-source make system
+discord	All-in-one voice and text chat for gamers
+docker	Pack, ship and run any application as a lightweight container
+docker-buildx	Docker CLI plugin for extended build capabilities with BuildKit
+docker-compose	Fast, isolated development environments using Docker
+docker-runit	Runit service script for docker
+doctl	The official command line interface for the DigitalOcean API
+efibootmgr	Linux user-space application to modify the EFI Boot Manager
+elogind-runit	runit service scripts for elogind
+eww	Standalone widget system made in Rust
+ex-vi-compat	The ex and vi commands based on vim's compatibility modes
+firefox-bin	Standalone web browser from mozilla.org - Static binaries from upstream
+fwupd	Simple daemon to allow session software to update firmware
+git	the fast distributed version control system
+git-absorb	git commit --fixup, but automatic
+git-filter-repo	Quickly rewrite git repository history (filter-branch replacement)
+git-lfs	Git extension for versioning large files
+github-cli	The GitHub CLI
+google-chrome	The popular web browser by Google (Stable Channel)
+grim	Screenshot utility for Wayland
+grub	GNU GRand Unified Bootloader (2)
+hyperfine	A command-line benchmarking tool
+hyprland	a highly customizable dynamic tiling Wayland compositor
+hyprpaper	a blazing fast wayland wallpaper utility with IPC controls
+inter-font	A typeface specially designed for user interfaces
+jq	Command-line JSON processor
+less	A terminal based program for viewing text files
+libnotify	Library for sending desktop notifications
+libreoffice-still	LibreOffice maintenance branch
+linux	The Linux kernel and modules
+linux-firmware	Firmware files for Linux - Default set
+linux-headers	Headers and scripts for building modules for the Linux kernel
+localsend	An open source cross-platform alternative to AirDrop
+mako	Lightweight notification daemon for Wayland
+minecraft-launcher	Official Minecraft Launcher
+mpv	a free, open source, and cross-platform media player
+nemo	File manager for Cinnamon (Nautilus fork)
+neovim	Fork of Vim aiming to improve user experience, plugins, and GUIs
+networkmanager	Network connection manager and user applications
+networkmanager-runit	runit service scripts for networkmanager
+oculante	A minimalistic image viewer with analysis and editing tools
+okular	Document Viewer
+openresolv	resolv.conf management framework (resolvconf)
+openssh-runit	runit service scripts for openssh
+os-prober	Utility to detect other OSes on a set of drives
+perf	Linux kernel performance auditing tool
+pipewire	Low-latency audio/video router and processor
+pipewire-alsa	Low-latency audio/video router and processor - ALSA configuration
+pipewire-audio	Low-latency audio/video router and processor - Audio support
+pipewire-pulse	Low-latency audio/video router and processor - PulseAudio replacement
+playerctl	mpris media player controller and lib for spotify, vlc, audacious, bmp, xmms2, and others.
+qt6-wayland	Provides APIs for Wayland
+rawtherapee	A powerful cross-platform raw image processing program
+ripgrep	A search tool that combines the usability of ag with the raw speed of grep
+rofi	A window switcher, application launcher and dmenu replacement
+rsync	A fast and versatile file copying tool for remote and local files
+runit	a cross-platform Unix init scheme with service supervision
+rustup	The Rust toolchain installer
+signal-desktop	Signal Private Messenger for Linux
+slurp	Select a region in a Wayland compositor
+sof-firmware	Sound Open Firmware
+tmux	Terminal multiplexer
+transmission-gtk	Fast, easy, and free BitTorrent client (GTK+ GUI)
+ttf-apple-emoji	Apple Color Emoji is a color typeface used by iOS and macOS to display emoji
+ttf-nerd-fonts-symbols-mono	High number of extra glyphs from popular 'iconic fonts' (monospace)
+ttf-victor-mono	Unoffical Victor Mono(TTF) AUR package
+typst	A markup-based typesetting system for the sciences
+unzip	For extracting and viewing files in .zip archives
+upower	Abstraction for enumerating power devices, listening to device events and querying history and statistics
+uv	An extremely fast Python package installer and resolver written in Rust
+vim	Vi Improved, a highly configurable, improved version of the vi text editor
+vulkan-intel	Open-source Vulkan driver for Intel GPUs
+whisper-cpp	Port of OpenAI's Whisper model in C/C++
+whitesur-cursor-theme-git	WhiteSur cursors theme for linux desktops
+whitesur-icon-theme	MacOS Big Sur like icon theme for linux desktops
+wireguard-tools	next generation secure network tunnel - tools for configuration
+wireplumber	Session / policy manager implementation for PipeWire
+wl-clipboard	Command-line copy/paste utilities for Wayland
+wtype	xdotool type for wayland
+xdg-desktop-portal-hyprland	xdg-desktop-portal backend for hyprland
+xdg-utils	Command line tools that assist applications with a variety of desktop integration tasks
+yt-dlp	A youtube-dl fork with additional features and fixes
+zed	A high-performance, multiplayer code editor from the creators of Atom and Tree-sitter
+zip	Compressor/archiver for creating and modifying zipfiles
+zsh	A very advanced and programmable command interpreter (shell) for UNIX
